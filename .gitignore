@@ -1,0 +1,8 @@
+# project:breakthrough
+*
+!.gitignore
+# ---AUTO-Generated---
+# .gitignores/root.gitignore
+!README.md
+!LICENSE.*
+!SKILL.md
